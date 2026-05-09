@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Laundry Service</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- ========================= -->
+  <!-- NAVBAR -->
+  <!-- ========================= -->
+
+  <nav class="navbar">
+
+    <div class="container nav-inner">
+
+      <img src="logo.png" alt="Logo" class="logo">
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+
+      <button class="user-btn">
+        Siddharth
+      </button>
+
+    </div>
+
+  </nav>
+
+  <!-- ========================= -->
+  <!-- HERO SECTION -->
+  <!-- ========================= -->
+
+  <section class="hero" id="home">
+
+    <div class="container hero-wrap">
+
+      <!-- LEFT -->
+
+      <div class="hero-text">
+
+        <h1>
+          Revitalize Your Clothes with Expert
+          <span>Laundry Services!</span>
+        </h1>
+
+        <p>
+          From premium dry cleaning to swift wash and fold, we deliver care and convenience.
+          Schedule a pickup and rediscover the freshness of your clothes today!
+        </p>
+
+        <button class="hero-btn">
+          <i class="fa-solid fa-calendar-check"></i>
+          Book a service today!
+        </button>
+
+      </div>
+
+      <!-- RIGHT -->
+
+      <div class="hero-img">
+
+              <img src="https://cdn-icons-png.flaticon.com/512/2975/2975175.png" alt="Laundry machine">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- ACHIEVEMENTS -->
+  <!-- ========================= -->
+
+  <section class="achievement">
+
+    <div class="container achievement-wrap">
+
+      <h2 class="achievement-title">
+        Our Achievements
+      </h2>
+
+      <div class="stat">
+        <h3>15+</h3>
+        <p>Laundry Services</p>
+      </div>
+
+      <div class="stat">
+        <h3>240+</h3>
+        <p>Happy Customers</p>
+      </div>
+
+      <div class="stat">
+        <h3>2+ Yrs</h3>
+        <p>Experience</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- SERVICES SECTION -->
+  <!-- ========================= -->
+
+  <section class="services-section" id="services">
+
+    <div class="container service-layout">
+
+      <!-- LEFT CARD -->
+
+      <div class="card services-card">
+
+        <h2>Our Services</h2>
+
+        <p class="small">
+          Click on the add to cart button to add the services to your cart
+        </p>
+
+        <div class="divider"></div>
+
+        <!-- SERVICE ROW -->
+
+        <div class="service-row" data-name="Dry Cleaning" data-price="200">
+
+          <div class="service-name">
+            👕 Dry Cleaning
+            <span>₹200.00</span>
+          </div>
+
+          <button type="button" class="add-btn">
+            Add Item ⊕
+          </button>
+
+        </div>
+
+        <!-- SERVICE ROW -->
+
+        <div class="service-row" data-name="Wash & Fold" data-price="100">
+
+          <div class="service-name">
+            🧺 Wash & Fold
+            <span>₹100.00</span>
+          </div>
+
+          <button type="button" class="add-btn">
+            Add Item ⊕
+          </button>
+
+        </div>
+
+        <!-- SERVICE ROW -->
+
+        <div class="service-row" data-name="Ironing" data-price="30">
+
+          <div class="service-name">
+            🧼 Ironing
+            <span>₹30.00</span>
+          </div>
+
+          <button type="button" class="add-btn">
+            Add Item ⊕
+          </button>
+
+        </div>
+
+        <!-- SERVICE ROW -->
+
+        <div class="service-row" data-name="Stain Removal" data-price="500">
+
+          <div class="service-name">
+            ✨ Stain Removal
+            <span>₹500.00</span>
+          </div>
+
+          <button type="button" class="add-btn">
+            Add Item ⊕
+          </button>
+
+        </div>
+
+        <!-- SERVICE ROW -->
+
+        <div class="service-row" data-name="Leather Cleaning" data-price="999">
+
+          <div class="service-name">
+            🧥 Leather Cleaning
+            <span>₹999.00</span>
+          </div>
+
+          <button type="button" class="add-btn">
+            Add Item ⊕
+          </button>
+
+        </div>
+
+        <!-- SERVICE ROW -->
+
+        <div class="service-row" data-name="Wedding Dress Cleaning" data-price="2800">
+
+          <div class="service-name">
+            👗 Wedding Dress Cleaning
+            <span>₹2800.00</span>
+          </div>
+
+          <button type="button" class="add-btn">
+            Add Item ⊕
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+
+      <div class="right-col">
+
+        <!-- CART -->
+
+        <div class="card cart-card">
+
+          <h3>Added Items</h3>
+
+          <table>
+
+            <thead>
+
+              <tr>
+                <th>S.No</th>
+                <th>Service Name</th>
+                <th>Price</th>
+                <th>Remove</th>
+              </tr>
+
+            </thead>
+
+            <tbody id="cartBody">
+
+              <tr>
+                <td colspan="4" class="empty-cart">
+                  No Items Added
+                </td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+          <div class="total">
+
+            <span>Total Amount</span>
+
+            <strong id="totalAmount">
+              ₹ 0
+            </strong>
+
+          </div>
+
+        </div>
+
+        <!-- BOOKING FORM -->
+
+        <div class="card book-card">
+
+          <h3>Book Now</h3>
+
+          <div id="successMsg" class="success-msg">
+            Booking Successful ✅
+          </div>
+
+          <form id="bookingForm">
+
+            <label>Full Name</label>
+
+            <input type="text" id="customerName" placeholder="John Doe">
+
+            <label>Email ID</label>
+
+            <input type="email" id="customerEmail" placeholder="mail@gmail.com">
+
+            <label>Phone Number</label>
+
+            <input type="tel" id="customerPhone" placeholder="0000000000">
+
+            <button type="button" class="book-submit">
+              Book Now
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- FEATURES -->
+  <!-- ========================= -->
+
+  <section class="features" id="about">
+
+    <div class="container feature-grid">
+
+      <div class="feature-item">
+        <i class="fa-solid fa-shirt fa-3x"></i>
+        <h4>Premium Services</h4>
+        <p>Experience high quality laundry care and cleaning.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-headset fa-3x"></i>
+        <h4>Quick Support</h4>
+        <p>Friendly support team available for your help anytime.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-truck fa-3x"></i>
+        <h4>Free Pickup</h4>
+        <p>Convenient pickup and delivery service at your doorstep.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-tags fa-3x"></i>
+        <h4>Affordable Prices</h4>
+        <p>Best laundry services at budget friendly prices.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- NEWSLETTER -->
+  <!-- ========================= -->
+
+  <section class="newsletter">
+
+    <div class="container newsletter-box">
+
+      <div class="newsletter-left">
+
+        <h2>
+          Subscribe to our newsletter.
+        </h2>
+
+      </div>
+
+      <form class="newsletter-form">
+
+        <input type="text" id="newsName" placeholder="Full name">
+
+        <input type="email" id="newsEmail" placeholder="Email">
+
+        <button type="submit">
+          Subscribe
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- FOOTER -->
+  <!-- ========================= -->
+
+  <footer class="footer" id="contact">
+
+    <div class="container footer-grid">
+
+      <!-- COL -->
+
+      <div class="footer-col">
+
+        <h3>Logo</h3>
+
+        <p>
+          About us <br>
+          Premium laundry service with quality care.
+        </p>
+
+      </div>
+
+      <!-- COL -->
+
+      <div class="footer-col">
+
+        <h4>Important Links</h4>
+
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Contact us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+
+      </div>
+
+      <!-- COL -->
+
+      <div class="footer-col">
+
+        <h4>Contact</h4>
+
+        <p>
+          mail@site.com <br>
+          +91 91234 56780
+        </p>
+
+      </div>
+
+      <!-- COL -->
+
+      <div class="footer-col">
+
+        <h4>Follow Us</h4>
+
+        <div class="social">
+
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- EMAILJS -->
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- JS -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
